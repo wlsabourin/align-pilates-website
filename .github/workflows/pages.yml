@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write   # to tag each new version and create its GitHub release
   pages: write
   id-token: write
 
@@ -46,3 +46,19 @@ jobs:
 
       - id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Tag and release a new version
+        # The first time a version from CHANGELOG.md is published, tag this commit vX.Y and
+        # create a GitHub release with that version's changelog notes. Later pushes with the
+        # same version just publish the site (the footer time still updates).
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version="$(grep -m1 -oE '^## [0-9]+\.[0-9]+' CHANGELOG.md | cut -c4-)"
+          tag="v${version}"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "$tag is already released; site updated without a new version."
+            exit 0
+          fi
+          awk -v v="## ${version}" '$0==v{on=1;next} /^## /{if(on)exit} on' CHANGELOG.md > notes.md
+          gh release create "$tag" --target "$GITHUB_SHA" --title "Version ${version}" --notes-file notes.md

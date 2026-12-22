@@ -1,4 +1,4 @@
-# Kept on Wesley's machine, not in the repo
+# Kept on Wesley's machine, not in the repo (originals/ IS in the repo: full-size JPEG/PNG originals, never published to the site)
 *.CR2
 *.ARW
 *.NEF
@@ -8,7 +8,6 @@
 *.ai
 *.zip
 raws/
-originals/
 
 # Secrets and local clutter
 .env
