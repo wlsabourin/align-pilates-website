@@ -1,23 +1,16 @@
-# Align Pilates Website
+# Align Pilates website
 
-Source for the Align Pilates website, published with GitHub Pages.
+The Align Pilates site (alignpilates.fit), built as plain HTML and CSS.
 
-## Live site
+- Pages: `index.html`, `method.html`, `classes.html`, `day-one.html`, `pricing.html`, `about.html`, `quiz.html` (placeholder)
+- Styles: `styles.css`
+- Photos and logos: `assets/photos/`, `assets/logos/`
+- Brief and build steps: `docs/`
 
-https://wlsabourin.github.io/align-pilates-website/
+## Preview
 
-## How publishing works
+Open `index.html` in a browser. The footer says "Local preview · not published".
 
-- Everything in the root of the `main` branch is served as a static site.
-- `index.html` is the home page.
-- Push to `main` and GitHub Pages redeploys in about a minute.
-- `.nojekyll` makes Pages serve files as they are, without Jekyll processing.
+## Publishing
 
-## Custom domain (optional)
-
-To use your own domain (for example `alignpilates.com`):
-
-1. Add a `CNAME` file to the repo root containing just the domain.
-2. At your DNS provider, point the domain to GitHub Pages
-   (A records for the apex domain, or a CNAME record for `www` → `wlsabourin.github.io`).
-3. In **Settings → Pages**, enter the domain and turn on **Enforce HTTPS**.
+Set up the same way as the Altitude site: every push to `main` publishes the site to GitHub Pages (about a minute; see the Actions tab). Every page footer shows the version and when it was last updated, in Eastern time, so you can always tell which version is live. The version is the top `## x.y` heading in `CHANGELOG.md`: add an entry and bump it with each change you publish. Work on a branch and open a pull request when you want a change reviewed before it goes live.

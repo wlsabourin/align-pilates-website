@@ -1,26 +1,260 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Align Pilates</title>
-  <meta name="description" content="Align Pilates: website coming soon.">
-  <style>
-    :root { --bg: #f7f4ef; --ink: #2b2b2b; --muted: #6b6b6b; }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0; min-height: 100vh; display: grid; place-items: center;
-      background: var(--bg); color: var(--ink);
-      font-family: Georgia, "Times New Roman", serif; text-align: center; padding: 16px;
-    }
-    h1 { font-weight: normal; letter-spacing: 0.2em; text-transform: uppercase; margin: 0 0 0.5rem; }
-    p { color: var(--muted); font-family: system-ui, sans-serif; margin: 0; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Align Pilates | Reformer Pilates in Zebulon, NC</title>
+<meta name="claude:search" content="Homepage wireframe for a reformer Pilates studio website. It opens with a large wordmark and studio photo, then introduces the studio's own training method, lists the site's chapters like a training manual, explains three ways classes get harder, and points visitors to a class-finder quiz and booking. Black and white editorial layout with large photos, a class carousel and thin rules.">
+<meta name="description" content="The Align Method: strength training on the reformer in downtown Zebulon, NC. Classes capped at seven, coached for all 50 minutes.">
+<link rel="canonical" href="https://www.alignpilates.fit/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Align Pilates">
+<meta property="og:title" content="Align Pilates | Reformer Pilates in Zebulon, NC">
+<meta property="og:description" content="The Align Method: strength training on the reformer in downtown Zebulon, NC. Classes capped at seven, coached for all 50 minutes.">
+<meta property="og:url" content="https://www.alignpilates.fit/">
+<meta property="og:image" content="https://www.alignpilates.fit/assets/photos/hero.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ExerciseGym",
+  "name": "Align Pilates",
+  "description": "Reformer Pilates studio in downtown Zebulon, NC. Small classes capped at seven, built on The Align Method.",
+  "url": "https://www.alignpilates.fit/",
+  "telephone": "+1-919-421-1982",
+  "email": "info@alignpilates.fit",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "108 North Arendell Ave",
+    "addressLocality": "Zebulon",
+    "addressRegion": "NC",
+    "postalCode": "27597",
+    "addressCountry": "US"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 35.8215814, "longitude": -78.3126281 },
+  "areaServed": ["Zebulon", "Wendell", "Knightdale", "Wake County"],
+  "sameAs": [
+    "https://www.instagram.com/align_pilates_nc/",
+    "https://www.mindbodyonline.com/explore/locations/align-pilates-zebulon-nc"
+  ]
+}
+</script>
+<link rel="icon" href="assets/logos/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/logos/favicon.png">
+<link rel="apple-touch-icon" href="assets/logos/apple-touch-icon.png">
+<link rel="stylesheet" href="https://use.typekit.net/xit8bfw.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;1,300&family=Inter:wght@400;500&display=swap">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main>
-    <h1>Align Pilates</h1>
-    <p>Our new website is coming soon.</p>
-  </main>
+
+<!-- NAV (shared) -->
+<header class="nav" id="nav">
+  <div class="wrap">
+    <ul>
+      <li><a href="method.html">The Method</a></li>
+      <li><a href="classes.html">Classes</a></li>
+      <li><a href="day-one.html">Day One</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <a class="mark" href="index.html"><img src="assets/logos/align-mark.png" alt="Align Pilates home" width="56" height="56"></a>
+    <div class="right">
+      <a class="btn" href="https://www.mindbodyonline.com/explore/locations/align-pilates-zebulon-nc" target="_blank" rel="noopener">Book now</a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><span></span></button>
+    </div>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile">
+    <a class="row" href="method.html">The Method</a>
+    <a class="row" href="classes.html">Classes</a>
+    <a class="row" href="day-one.html">Day One</a>
+    <a class="row" href="pricing.html">Pricing</a>
+    <a class="row" href="about.html">About</a>
+    <div class="btns">
+      <a class="btn outline" href="quiz.html">Find your starting point</a>
+      <a class="btn" href="https://www.mindbodyonline.com/explore/locations/align-pilates-zebulon-nc" target="_blank" rel="noopener">Book now</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <!-- TOP — same structure as Altitude: wordmark, then full-bleed photo -->
+  <section class="top" aria-label="Align Pilates">
+    <div class="top-mark"><h1 class="wordmark">Align Pilates</h1></div>
+    <div class="ph top-photo" data-slot="hero.jpg"><img src="assets/photos/hero.jpg" alt="Clients working on Balanced Body reformers at Align Pilates, in black and white" fetchpriority="high" style="object-position:30% center"></div>
+  </section>
+
+  <!-- THE PROGRAMME (first section): editorial layout -->
+  <section class="wrap section editorial">
+    <header class="ed-head">
+      <p class="label">No. 01 &nbsp;&mdash;&nbsp; The programme</p>
+      <h2 class="ed-title">The Align<br>Method</h2>
+      <p class="ed-stand">You show up. We handle the rest.</p>
+    </header>
+    <div class="ed-body">
+      <p>This isn't a class you can take at any studio. The Align Method is our own programme, strength training on the reformer, created by our owner, a corrective exercise specialist, and built on anatomy.</p>
+      <p>Every class keeps getting harder in three ways: more load, less stability, or more control. And with only seven people in the room, a coach is watching your form for all 50 minutes.</p>
+      <p class="ed-links"><a class="textlink" href="quiz.html">Find your starting point &rarr;</a></p>
+    </div>
+
+    <!-- teaser: the three ways, no subheadings; the detail lives on method.html -->
+    <a class="teaser" href="method.html" aria-label="Every class gets harder in three ways. Discover the method.">
+      <span class="t-line">More load <i>/</i> Less stability <i>/</i> More control</span>
+      <span class="t-cta">Discover the method &rarr;</span>
+    </a>
+  </section>
+
+  <!-- PHOTO STRIP -->
+  <section class="strip" aria-label="Inside the studio">
+    <div class="ph" data-slot="strip-1.jpg"><img src="assets/photos/strip-1.jpg" alt="Feet in grip socks on the footbar during footwork" loading="lazy" decoding="async" style="object-position:center 62%"></div>
+    <div class="ph" data-slot="strip-2.jpg"><img src="assets/photos/strip-2.jpg" alt="A client's hand braced on the reformer" loading="lazy" decoding="async" style="object-position:38% center"></div>
+    <div class="ph" data-slot="strip-3.jpg"><img src="assets/photos/strip-3.jpg" alt="Feet in grip socks, legs lifted in tabletop on the reformer" loading="lazy" decoding="async" style="object-position:58% center"></div>
+  </section>
+
+  <!-- CLASSES CAROUSEL -->
+  <section class="dark">
+    <div class="wrap section">
+      <div class="rowhead">
+        <div><h2 class="h-section">The classes</h2><p class="tagline" style="margin-top:12px">Five ways to work one programme.</p></div>
+        <div class="arrows"><button type="button" data-dir="-1" aria-label="Previous classes">&larr;</button><button type="button" data-dir="1" aria-label="Next classes">&rarr;</button></div>
+      </div>
+      <div class="carousel" id="carousel" tabindex="0" aria-label="Classes">
+        <article><div class="ph" data-slot="class-slow-flow.jpg"><img src="assets/photos/class-slow-flow.jpg" alt="Client in Slow Flow class" loading="lazy" decoding="async" style="object-position:18% center"></div><p class="label muted">Beginner friendly</p><h3>Slow Flow</h3><p>Core strength, balance and mobility at a slow, controlled pace.</p></article>
+        <article><div class="ph" data-slot="class-all-levels.jpg"><img src="assets/photos/class-all-levels.jpg" alt="Client in All Levels class" loading="lazy" decoding="async" style="object-position:center 35%"></div><p class="label muted">All levels</p><h3>All Levels</h3><p>A balanced, full-body flow, layered to meet you where you are.</p></article>
+        <article><div class="ph" data-slot="class-intermediate.jpg"><img src="assets/photos/class-intermediate.jpg" alt="Client in Intermediate class" loading="lazy" decoding="async" style="object-position:74% center"></div><p class="label muted">Intermediate</p><h3>Intermediate</h3><p>Athletic, endurance-based work, from inversions to planks.</p></article>
+        <article><div class="ph" data-slot="class-sculpt.jpg"><img src="assets/photos/class-sculpt.jpg" alt="Client in Sculpt class" loading="lazy" decoding="async" style="object-position:center 35%"></div><p class="label muted">Intermediate</p><h3>Sculpt</h3><p>Our signature class. Dumbbells, lunges and squats on the reformer.</p></article>
+        <article><div class="ph" data-slot="class-jump.jpg"><img src="assets/photos/class-jump.jpg" alt="A client working on the reformer while a coach spots him" loading="lazy" decoding="async" style="object-position:center 30%"></div><p class="label muted">Intermediate</p><h3>Jump + Reformer</h3><p>Jumpboard cardio intervals with reformer strength work.</p></article>
+      </div>
+      <p style="margin-top:28px"><a class="textlink" href="classes.html">See all classes &rarr;</a></p>
+    </div>
+  </section>
+
+  <!-- REVIEWS: real client reviews from Google and Mindbody, quoted word for word
+       (Blair: first paragraph, "Athelte" typo corrected; Isaiah: one sentence from a longer review).
+       Auto-scrolling carousel; pauses on hover/focus; static and swipeable when reduced motion is on. -->
+  <section class="band reviews-band">
+    <div class="wrap section rv-head">
+      <p class="label muted">In their words</p>
+      <h2 class="h-section">What clients say</h2>
+      <p class="rv-stars" aria-label="Rated 5 out of 5 stars"><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span></p>
+      <p class="tagline">Rated 5.0 on Google and Mindbody.</p>
+    </div>
+    <div class="rv-viewport" tabindex="0" aria-label="Client reviews">
+      <div class="rv-track" id="rv-track">
+          <figure class="rv-card"><blockquote>&ldquo;I’ve been working with Erica for almost a year now, and I can honestly say it’s been life-changing. I am a Division One Athlete and I’ve struggled with severe back pain for a long time. Through her guidance and expertise, I’ve experienced significant relief.&rdquo;</blockquote><figcaption><span class="rv-init" aria-hidden="true">B</span><span><b>Blair A.</b><span class="muted">Google review</span></span></figcaption></figure>
+          <figure class="rv-card"><blockquote>&ldquo;I was actually ready to quit pilates altogether because I felt it was not challenging enough and a waste of my time. Erica took my feedback and completely reignited my passion for pilates! My balance, core and ankle strength, mobility, proprioception and overall body control have all drastically improved in the past year.&rdquo;</blockquote><figcaption><span class="rv-init" aria-hidden="true">H</span><span><b>Heather L.</b><span class="muted">Google review</span></span></figcaption></figure>
+          <figure class="rv-card"><blockquote>&ldquo;I am a football player at NC State and I truly believe the work I am doing with her is making me a better athlete and more mobile and flexible.&rdquo;</blockquote><figcaption><span class="rv-init" aria-hidden="true">I</span><span><b>Isaiah S.</b><span class="muted">Google review</span></span></figcaption></figure>
+          <figure class="rv-card"><blockquote>&ldquo;Every class challenges me in new ways, and I can feel myself leveling up week after week. Erica is knowledgeable, encouraging, and creates an environment that is welcoming while still pushing you to grow.&rdquo;</blockquote><figcaption><span class="rv-init" aria-hidden="true">M</span><span><b>Marisol R.</b><span class="muted">Google review</span></span></figcaption></figure>
+          <figure class="rv-card"><blockquote>&ldquo;Erica is amazing at instruction and always provides a wonderful workout. In this class, I am able to improve flexibility while preserving strength in my days between strength training. Highly recommended.&rdquo;</blockquote><figcaption><span class="rv-init" aria-hidden="true">T</span><span><b>Tosha C.</b><span class="muted">Mindbody review</span></span></figcaption></figure>
+          <figure class="rv-card"><blockquote>&ldquo;Wow! Working out with Erica is like working with a personal trainer! She is a skilled instructor with incredible knowledge of the body and how it works together!!!&rdquo;</blockquote><figcaption><span class="rv-init" aria-hidden="true">V</span><span><b>Vicki H.</b><span class="muted">Mindbody review</span></span></figcaption></figure>
+          <figure class="rv-card"><blockquote>&ldquo;Erica provides a warm and inviting atmosphere. Great classes for beginners to advanced level. So happy I don’t have to drive to Raleigh for Pilates anymore!&rdquo;</blockquote><figcaption><span class="rv-init" aria-hidden="true">L</span><span><b>Leslie P.</b><span class="muted">Google review</span></span></figcaption></figure>
+          <figure class="rv-card"><blockquote>&ldquo;The intermediate Pilates class is one of the best parts of my weekly routine. Erica is fantastic, bringing her expertise, encouragement, and energy to every class.&rdquo;</blockquote><figcaption><span class="rv-init" aria-hidden="true">M</span><span><b>Mareth B.</b><span class="muted">Mindbody review</span></span></figcaption></figure>
+          <figure class="rv-card"><blockquote>&ldquo;Erica is the gold standard for instructors! I love the personalization of exercises so it can truly be as difficult as you want it to be.&rdquo;</blockquote><figcaption><span class="rv-init" aria-hidden="true">A</span><span><b>Ali E.</b><span class="muted">Mindbody review</span></span></figcaption></figure>
+          <figure class="rv-card"><blockquote>&ldquo;I’ve taken 14 classes as of now and I have seen a significant difference in my strength and balance.&rdquo;</blockquote><figcaption><span class="rv-init" aria-hidden="true">J</span><span><b>Jazmine W.</b><span class="muted">Google review</span></span></figcaption></figure>
+          <figure class="rv-card"><blockquote>&ldquo;Wesley is an exceptional instructor. Her cues are audible and concise. She provides additional ways to challenge if needed.&rdquo;</blockquote><figcaption><span class="rv-init" aria-hidden="true">T</span><span><b>Tosha C.</b><span class="muted">Mindbody review</span></span></figcaption></figure>
+      </div>
+    </div>
+    <p class="wrap rv-link"><a class="textlink" href="https://www.google.com/maps/place/Align+Pilates/@35.8215814,-78.3126281,17z/data=!4m8!3m7!1s0x89ac477684ed424b:0x9ea9818aae913862!8m2!3d35.8215814!4d-78.3126281!9m1!1b1" target="_blank" rel="noopener">Google reviews &rarr;</a><a class="textlink" href="https://www.mindbodyonline.com/explore/locations/align-pilates-zebulon-nc" target="_blank" rel="noopener">Mindbody reviews &rarr;</a></p>
+  </section>
+
+  <!-- 6. FIND YOUR STARTING POINT -->
+  <section class="start">
+    <div class="ph" data-slot="start.jpg"><img src="assets/photos/start.jpg" alt="A coach guiding a new client on the reformer" loading="lazy" decoding="async" style="object-position:center 35%"></div>
+    <div class="panel">
+      <h2 class="h-section">Find your starting point</h2>
+      <p class="tagline">A few questions, and we'll tell you where to begin.</p>
+      <a class="btn" href="quiz.html">Take the quiz</a>
+    </div>
+  </section>
+
+  <!-- 4. CONTENTS -->
+  <section class="wrap section">
+    <h2 class="h-section">The guide</h2>
+    <ol class="contents">
+        <li><a href="method.html"><span class="num">01</span><div class="ph" data-slot="method-load.jpg"><img src="assets/photos/method-load.jpg" alt="" loading="lazy" decoding="async" style="object-position:48% center"></div><span class="name">The Method</span><span class="desc muted">How the programme works.</span><span class="arrow" aria-hidden="true">&rarr;</span></a></li>
+        <li><a href="classes.html"><span class="num">02</span><div class="ph" data-slot="class-sculpt.jpg"><img src="assets/photos/class-sculpt.jpg" alt="" loading="lazy" decoding="async" style="object-position:center 35%"></div><span class="name">The Classes</span><span class="desc muted">What each class does, and where to start.</span><span class="arrow" aria-hidden="true">&rarr;</span></a></li>
+        <li><a href="day-one.html"><span class="num">03</span><div class="ph" data-slot="first-week.jpg"><img src="assets/photos/first-week.jpg" alt="" loading="lazy" decoding="async" style="object-position:center 30%"></div><span class="name">Day One</span><span class="desc muted">What to expect, and answers to common questions.</span><span class="arrow" aria-hidden="true">&rarr;</span></a></li>
+        <li><a href="pricing.html"><span class="num">04</span><div class="ph" data-slot="building.jpg"><img src="assets/photos/building.jpg" alt="" loading="lazy" decoding="async" style="object-position:center 40%"></div><span class="name">Pricing</span><span class="desc muted">Drop-ins, packs, and memberships with Altitude.</span><span class="arrow" aria-hidden="true">&rarr;</span></a></li>
+        <li><a href="about.html"><span class="num">05</span><div class="ph" data-slot="studio-1.jpg"><img src="assets/photos/studio-1.jpg" alt="" loading="lazy" decoding="async" style="object-position:center 40%"></div><span class="name">About</span><span class="desc muted">The studio and your coaches.</span><span class="arrow" aria-hidden="true">&rarr;</span></a></li>
+    </ol>
+  </section>
+
+  <!-- LOCAL / SEO: who we are and where, in plain words -->
+  <section class="findus">
+    <div class="fu-text">
+      <p class="label muted">Find us</p>
+      <h2 class="h-section">Reformer Pilates in Zebulon, NC</h2>
+      <p class="lede">Align Pilates is a reformer Pilates studio in downtown Zebulon, North Carolina, on North Arendell Avenue in the same building as our sister yoga studio, Altitude. If you've been driving into Raleigh for a hard workout, you don't have to anymore. We're a short drive from Wendell and Knightdale, with small, coached classes for every level.</p>
+      <dl class="fu-info">
+        <div><dt>Address</dt><dd>108 North Arendell Ave<br>Zebulon, NC 27597</dd></div>
+        <div><dt>Call or text</dt><dd><a href="tel:+19194211982">(919) 421-1982</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:info@alignpilates.fit">info@alignpilates.fit</a></dd></div>
+        <div><dt>Upstairs</dt><dd><a href="https://studio.altitude.yoga" target="_blank" rel="noopener">Altitude Yoga</a></dd></div>
+      </dl>
+      <p><a class="btn outline" href="https://www.google.com/maps/place/Align+Pilates/@35.8215814,-78.3126281,17z" target="_blank" rel="noopener">Get directions</a></p>
+    </div>
+    <div class="ph fu-photo" data-slot="building.jpg"><img src="assets/photos/building.jpg" alt="Looking out the studio's front windows onto downtown Zebulon" loading="lazy" decoding="async" style="object-position:center 40%"></div>
+  </section>
+
+  <!-- 8. CLOSING: full-bleed photo -->
+  <section class="closing">
+    <div class="ph" data-slot="closing.jpg"><img src="assets/photos/closing.jpg" alt="A client in a single-leg bridge on the reformer, with the studio behind" loading="lazy" decoding="async"></div>
+    <div class="wrap section">
+      <h2 class="h-section">Ready to train?</h2>
+      <p class="tagline">108 North Arendell Ave, Zebulon</p>
+      <a class="btn" href="https://www.mindbodyonline.com/explore/locations/align-pilates-zebulon-nc" target="_blank" rel="noopener">Book now</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER (shared) -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <a class="logo" href="index.html"><img src="assets/logos/align-logo-white.png" alt="Align Pilates, home" width="168" height="110"></a>
+        <p class="tagline" style="font-size:20px">You show up. We handle the rest.</p>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <p>108 North Arendell Ave<br>Zebulon, NC 27597</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><a href="mailto:info@alignpilates.fit">info@alignpilates.fit</a></p>
+        <p>Text or call (919) 421-1982</p>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <p><a href="https://www.instagram.com/align_pilates_nc/" target="_blank" rel="noopener">Instagram</a></p>
+        <p><a href="https://studio.altitude.yoga" target="_blank" rel="noopener">Altitude Yoga, our sister studio</a></p>
+        <p><a href="https://www.shop.altitude.yoga" target="_blank" rel="noopener">Shop</a></p>
+      </div>
+    </div>
+    <div class="base">
+      <span>&copy; 2026 Align Pilates &nbsp;&middot;&nbsp; <!--site-version-->Local preview · not published<!--/site-version--></span>
+      <span>Photos by @flicksbysavion_</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+  const nav=document.getElementById("nav"),btn=nav.querySelector(".menu-btn");
+  btn.addEventListener("click",()=>{const open=nav.classList.toggle("open");btn.setAttribute("aria-expanded",open);btn.setAttribute("aria-label",open?"Close menu":"Open menu")});
+  const rv=document.getElementById("rv-track");
+  if(rv&&!matchMedia("(prefers-reduced-motion: reduce)").matches){
+    [...rv.children].forEach(c=>{const d=c.cloneNode(true);d.setAttribute("aria-hidden","true");rv.appendChild(d)});
+    rv.classList.add("run");
+  }
+  const car=document.getElementById("carousel");
+  if(car){
+    const step=d=>{const card=car.querySelector("article");car.scrollBy({left:d*(card.offsetWidth+20),behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})};
+    document.querySelectorAll(".arrows button").forEach(b=>b.addEventListener("click",()=>step(+b.dataset.dir)));
+    car.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();step(1)}if(e.key==="ArrowLeft"){e.preventDefault();step(-1)}});
+  }
+}
+</script>
 </body>
 </html>
