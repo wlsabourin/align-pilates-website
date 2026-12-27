@@ -1,5 +1,5 @@
 # Publishes the Align site to GitHub Pages on every push to main (same setup as the Altitude site).
-# The published site is the pages, styles.css and assets/ — docs/ and project files stay out.
+# The published site is the pages, styles.css, quiz.css, quiz.js and assets/ — docs/ and project files stay out.
 name: Publish site
 
 on:
@@ -28,7 +28,7 @@ jobs:
       - name: Assemble site
         run: |
           mkdir _site
-          cp *.html styles.css robots.txt sitemap.xml _site/
+          cp *.html styles.css quiz.css quiz.js robots.txt sitemap.xml _site/
           cp -r assets _site/
           cp assets/logos/favicon.ico _site/
           find _site/assets -name '*.txt' -delete

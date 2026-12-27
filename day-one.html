@@ -18,7 +18,8 @@
 <link rel="apple-touch-icon" href="assets/logos/apple-touch-icon.png">
 <link rel="stylesheet" href="https://use.typekit.net/xit8bfw.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;1,300&family=Inter:wght@400;500&display=swap">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=guide-app-1">
+<link rel="stylesheet" href="quiz.css">
 </head>
 <body>
 
@@ -39,8 +40,8 @@
     </div>
   </div>
   <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile">
-    <a class="row" href="day-one.html">The Method</a>
-    <a class="row" href="day-one.html">Classes</a>
+    <a class="row" href="method.html">The Method</a>
+    <a class="row" href="classes.html">Classes</a>
     <a class="row" href="day-one.html">Day One</a>
     <a class="row" href="pricing.html">Pricing</a>
     <a class="row" href="about.html">About</a>
@@ -53,13 +54,13 @@
 
 <main>
 
-  <div class="ph page-photo top" data-slot="day-one-hero.jpg"><img src="assets/photos/day-one-hero.jpg" alt="Clients training by the studio's big front windows" fetchpriority="high"></div>
+  <div class="ph page-photo top" data-slot="day-one-img-0425.jpg"><img src="assets/photos/web/day-one-img-0425-1200.webp" srcset="assets/photos/web/day-one-img-0425-480.webp 480w, assets/photos/web/day-one-img-0425-800.webp 800w, assets/photos/web/day-one-img-0425-1200.webp 1200w, assets/photos/web/day-one-img-0425-1600.webp 1600w, assets/photos/web/day-one-img-0425-2000.webp 2000w" sizes="(max-width:600px) 200vw, (max-width:900px) 125vw, 100vw" alt="Clients getting ready for class at the studio" fetchpriority="high" style="object-position:center 25%"></div>
 
   <!-- PAGE HEADER -->
   <section class="wrap page-head">
     <p class="label">No. 03 &nbsp;&mdash;&nbsp; Day One</p>
     <h1 class="ed-title">Day<br>One</h1>
-    <p class="ed-stand">Everything you need to start the programme.</p>
+    <p class="ed-stand">Everything you need to start the program.</p>
   </section>
 
   <!-- BEFORE YOU COME -->
@@ -78,7 +79,7 @@
   <!-- YOUR FIRST CLASS -->
   <section class="band">
     <div class="wrap section origin">
-      <div class="ph" data-slot="first-class.jpg"><img src="assets/photos/first-class.jpg" alt="A coach showing a new client how to set up the reformer" loading="lazy" decoding="async" style="object-position:center 40%"></div>
+      <div class="ph" data-slot="first-class.jpg"><img src="assets/photos/web/first-class-1200.webp" srcset="assets/photos/web/first-class-480.webp 480w, assets/photos/web/first-class-800.webp 800w, assets/photos/web/first-class-1200.webp 1200w, assets/photos/web/first-class-1600.webp 1600w" sizes="(max-width:820px) 100vw, 435px" alt="A coach showing a new client how to set up the reformer" loading="lazy" decoding="async" style="object-position:center 0%"></div>
       <div class="origin-text">
         <p class="label muted">Your first class</p>
         <h2 class="h-section">We'll walk you through it</h2>
@@ -108,7 +109,7 @@
         </article>
       </div>
       <p class="either">Either way, your coach tells you when you're ready for the next rung.</p>
-      <p class="ladder" aria-label="The ladder">Slow Flow <i>&rarr;</i> All Levels <i>&rarr;</i> Intermediate <i>&rarr;</i> Sculpt <i>&rarr;</i> Jump + Reformer</p>
+      <p class="ladder">Slow Flow <i>&rarr;</i> All Levels <i>&rarr;</i> Intermediate / Sculpt / Jump + Reformer <small>(same level)</small></p>
     </div>
   </section>
 
@@ -132,8 +133,8 @@
       <h2 class="h-section">Policies</h2>
       <div class="policies">
       <div><h3>Osteoporosis</h3><p>Group classes are not suitable for clients with osteoporosis due to the risk of spinal flexion and high-impact movements. Your safety is our priority! If you have osteoporosis, we can refer you to one-on-one private sessions to ensure safe, effective movement.</p></div>
-      <div><h3>Pregnancy</h3><p>We love supporting moms-to-be! Once you've been cleared by your doctor, we recommend Slow Flow. Please let us know 24 hours before your first class so we can make sure the programme works for you.</p></div>
-      <div><h3>Injuries &amp; Accommodations</h3><p>Clients recovering from an injury or surgery are welcome once they've been cleared by their doctor. We recommend starting with Slow Flow. Please let us know 24 hours before your first class so we can make sure the programme works for you. Always listen to your body, and if something doesn't feel right, stop and let us know.</p></div>
+      <div><h3>Pregnancy</h3><p>We love supporting moms-to-be! Once you've been cleared by your doctor, we recommend Slow Flow. Please let us know 24 hours before your first class so we can make sure the program works for you.</p></div>
+      <div><h3>Injuries &amp; Accommodations</h3><p>Clients recovering from an injury or surgery are welcome once they've been cleared by their doctor. We recommend starting with Slow Flow. Please let us know 24 hours before your first class so we can make sure the program works for you. Always listen to your body, and if something doesn't feel right, stop and let us know.</p></div>
       </div>
     </div>
   </section>
@@ -147,9 +148,9 @@
   </section>
 
   <!-- 6. FIND YOUR STARTING POINT -->
-  <section class="start">
-    <div class="ph" data-slot="start.jpg"><img src="assets/photos/start.jpg" alt="A coach guiding a new client on the reformer" loading="lazy" decoding="async" style="object-position:center 35%"></div>
-    <div class="panel">
+  <section class="start qz" id="quiz" aria-label="Find your starting point">
+    <div class="ph" data-slot="start.jpg"><img src="assets/photos/web/start-1200.webp" srcset="assets/photos/web/start-480.webp 480w, assets/photos/web/start-800.webp 800w, assets/photos/web/start-1200.webp 1200w, assets/photos/web/start-1333.webp 1333w" sizes="(max-width:820px) 100vw, 50vw" alt="A coach guiding a new client on the reformer" loading="lazy" decoding="async" style="object-position:center 35%"></div>
+    <div class="panel" id="qz-app" aria-live="polite">
       <h2 class="h-section">Find your starting point</h2>
       <p class="tagline">A few questions, and we'll tell you where to begin.</p>
       <a class="btn" href="quiz.html">Take the quiz</a>
@@ -222,5 +223,6 @@
   }
 }
 </script>
+<script src="quiz.js"></script>
 </body>
 </html>

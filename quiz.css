@@ -1,0 +1,79 @@
+/* Align Pilates · Find your starting point quiz
+   Uses the site's variables from styles.css (--ink, --serif, --sans, --pad, --line).
+   Everything is scoped to .qz so nothing else on the site changes. */
+
+/* frame: same split as the homepage "Find your starting point" section */
+.qz{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);min-height:calc(100vh - 80px)}
+.qz .ph{position:relative;min-height:420px;overflow:hidden}
+.qz .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 35%}
+.qz .panel{background:var(--ink);color:#fff;padding:clamp(32px,4vw,56px) var(--pad);display:flex;flex-direction:column;justify-content:center;position:relative;isolation:isolate}
+.qz-in{width:100%;max-width:640px}
+.qz .h-section{color:#fff}
+.qz .tagline{margin:18px 0 26px}
+.qz .btn{background:#fff;color:var(--ink);border-color:#fff;cursor:pointer}
+.qz .btn:disabled{opacity:.4;cursor:not-allowed}
+.qz .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+
+/* questions */
+.qz .prog{display:flex;align-items:center;gap:14px;margin-bottom:30px}
+.qz .prog .bar{flex:1;height:1px;background:rgba(255,255,255,.25);position:relative}
+.qz .prog .bar i{position:absolute;left:0;top:-1px;height:3px;background:#fff;transition:width .35s ease}
+.qz .back,.qz .qback{background:none;border:0;padding:0;font:500 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;cursor:pointer;color:#9a978f}
+.qz .qtitle{font-family:var(--serif);font-weight:300;text-transform:uppercase;letter-spacing:.05em;line-height:1.05;font-size:clamp(28px,3.4vw,44px);margin:0 0 10px}
+.qz .qhint{color:#9a978f;margin:0 0 24px;font-size:15px}
+.qz .opts{display:grid;gap:10px}
+.qz .opt{display:flex;align-items:center;gap:16px;width:100%;text-align:left;background:transparent;border:1px solid rgba(255,255,255,.45);padding:16px 18px;font:400 16px/1.35 var(--sans);color:#fff;cursor:pointer;transition:background .15s,border-color .15s}
+.qz .opt:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.qz .opt .box{flex:none;width:18px;height:18px;border:1px solid #fff;display:grid;place-items:center}
+.qz .opt.multi .box{border-radius:0}.qz .opt:not(.multi) .box{border-radius:50%}
+.qz .opt.on{background:#fff;color:var(--ink);border-color:#fff}
+.qz .opt.on .box{border-color:var(--ink)}
+.qz .opt.on .box::after{content:"";width:8px;height:8px;background:var(--ink);border-radius:inherit}
+.qz .opt span:not(.box){border:0!important;text-decoration:none!important;padding:0!important}
+.qz .opt .sub{display:block;color:#9a978f;font-size:14px;margin-top:3px}
+.qz .opt.on .sub{color:#666}
+.qz .opt[disabled]{opacity:.35;cursor:not-allowed}
+.qz .chips{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.qz .chips .opt{padding:12px 16px;font-size:15px;border-style:dashed}
+.qz .label.muted{color:#9a978f}
+.qz .next{margin-top:22px}
+.qz .safety{margin-top:22px;background:none;border:0;padding:0;font:400 14px/1.4 var(--sans);color:#9a978f;text-decoration:underline;cursor:pointer;text-align:left}
+
+/* result */
+.qz .r-top{display:flex;justify-content:space-between;margin-bottom:28px}
+.qz .r-head{font-family:var(--serif);font-weight:300;text-transform:uppercase;letter-spacing:.06em;font-size:clamp(32px,3.4vw,50px);line-height:1.02;margin:0 0 24px}
+.qz .r-traits{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:-8px 0 22px;padding:0}
+.qz .r-traits li{border:1px solid rgba(255,255,255,.5);padding:7px 12px;font:500 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#e6e4df}
+.qz .r-cls{background:#fff;color:var(--ink);padding:22px 24px 20px;margin:0 0 22px}
+.qz .r-cls .label{color:#666;margin-bottom:8px}
+.qz .r-cls h3{font-family:var(--serif);font-weight:300;text-transform:uppercase;letter-spacing:.06em;font-size:clamp(34px,3.8vw,54px);line-height:1;margin:0;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.qz .tag{border:1px solid var(--ink);padding:6px 12px;font:500 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase}
+.qz .r-what{margin:12px 0 0;font-size:15px;line-height:1.5;max-width:34em}
+.qz .r-sheet{margin:0}
+.qz .r-sheet>div{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:20px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+.qz .r-sheet>div:first-child{padding-top:0}
+.qz .r-sheet dt{font:500 11px/1.45 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#9a978f;padding-top:3px}
+.qz .r-sheet dd{margin:0;font-size:15px;line-height:1.55;color:#d9d6d0}
+.qz .r-sheet .lead dt{color:#fff}.qz .r-sheet .lead dd{font-size:17px;color:#fff}
+.qz .r-cta,.qz .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.qz .r-cta .btn{white-space:normal;text-align:center;line-height:1.35;padding:12px 22px}
+.qz .r-help{margin:16px 0 0;font-size:14px;color:#9a978f}.qz .r-help a{color:#fff}
+/* "not cleared yet" screen */
+.qz .res .hd{border-top:1px solid rgba(255,255,255,.35);padding-top:18px;margin-bottom:18px}
+.qz .res .hd .label{color:#9a978f;margin-bottom:8px}
+.qz .res .rcls{font-family:var(--serif);font-weight:300;text-transform:uppercase;letter-spacing:.06em;font-size:clamp(32px,3.6vw,48px);line-height:1;margin:0}
+.qz .res .body p{margin:0 0 14px;line-height:1.6;max-width:34em}
+.qz .res .wait{border:1px solid rgba(255,255,255,.45);padding:16px 18px;max-width:34em}
+
+.qz .fade{animation:qzfade .35s ease}
+@keyframes qzfade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+@media(max-width:820px){
+  .qz{grid-template-columns:minmax(0,1fr);min-height:0}
+  .qz .ph{min-height:220px;height:220px}
+  .qz .r-sheet>div{grid-template-columns:minmax(0,1fr);gap:6px}
+}
+
+.start.qz{min-height:0}
+.start.qz .panel{padding:clamp(40px,6vw,80px) var(--pad)}
+@media(max-width:820px){.start.qz .ph{min-height:280px;height:auto}}

@@ -2,6 +2,14 @@
 
 Add a new entry at the top for each change you publish, and bump the number. The top `## x.y` heading is the version shown in every page footer.
 
+## 1.1
+
+- Refined the page background and editorial heading spacing; replaced the homepage text wordmark with the graphic logo.
+- Updated photo selections and crops, preserved color in selected images, and added the Members App screenshots.
+- Standardized site copy to American English.
+- Added the starting-point quiz to every page, and included its files when the site publishes.
+- Made photos much smaller to download, with sizes to suit phones and desktops; the homepage slideshow loads one photo ahead.
+
 ## 1.0
 
 - New Align website: Home, The Method, Classes, Day One, Pricing, About, and a quiz placeholder.

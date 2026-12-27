@@ -1,10 +1,13 @@
 # Align Pilates website
 
-The Align Pilates site (alignpilates.fit), built as plain HTML and CSS.
+The Align Pilates site (alignpilates.fit), built with plain HTML, CSS, and JavaScript.
 
-- Pages: `index.html`, `method.html`, `classes.html`, `day-one.html`, `pricing.html`, `about.html`, `quiz.html` (placeholder)
-- Styles: `styles.css`
+- Pages: `index.html`, `method.html`, `classes.html`, `day-one.html`, `pricing.html`, `about.html`, `quiz.html`
+- Styles: `styles.css`; quiz styles and logic: `quiz.css` and `quiz.js`
+- The quiz runs in the starting-point section on each page; `quiz.html` remains available as a standalone fallback.
+- Class and pack buttons use Align's Mindbody schedule; dual-studio membership buttons use the Mindbody link on Altitude's membership page.
 - Photos and logos: `assets/photos/`, `assets/logos/` (web copies, published); `originals/` (full-size originals, not published)
+- Web-sized photo copies: `assets/photos/web/`, made from the JPGs in `assets/photos/`. To swap a photo, add the new JPG there, set the `<img>` `src` to it, and run `python tools/optimize-photos.py` (needs `pip install pillow`)
 - Brief and build steps: `docs/`
 
 ## Preview
