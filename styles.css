@@ -71,6 +71,7 @@ a{color:inherit}
 /* footer */
 .footer{background:var(--ink);color:var(--cream);padding:64px 0 32px}
 .footer .grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:32px}
+.footer .grid>div:first-child{text-align:center}
 .footer .logo{color:#fff;display:inline-block;margin-bottom:18px;text-decoration:none}
 .footer .logo img{width:168px;height:auto}
 .footer h4{font:500 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;margin:0 0 14px;color:#a8a8a8}

@@ -6,6 +6,8 @@ Add a new entry at the top for each change you publish, and bump the number. The
 
 - Tuned the layout for iPhone and Android screens: slimmer top bar, larger tap areas, no text under 12px, full-width buttons, and photo crops that keep faces in view.
 - The menu now scrolls on phones held sideways, and the footer phone number can be tapped to call.
+- Refreshed the copy on Home, The Method, Day One, Pricing, and About; removed the "Two ways to start" section and the footer Shop link.
+- Each class on the Classes page now has its own Mindbody booking link.
 
 ## 1.1
 
