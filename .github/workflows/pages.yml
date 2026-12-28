@@ -40,6 +40,10 @@ jobs:
         # and this commit's time), and _site/version.json carries the same for checking.
         run: bash .github/stamp-version.sh _site
 
+      - name: Add redirects from the old Wix addresses
+        # After the stamp, which expects a footer version marker in every top-level page.
+        run: cp -r redirects/. _site/
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

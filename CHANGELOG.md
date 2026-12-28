@@ -2,6 +2,10 @@
 
 Add a new entry at the top for each change you publish, and bump the number. The top `## x.y` heading is the version shown in every page footer.
 
+## 1.3
+
+- Old addresses from the Wix site (About, Classes, Pricing plans, and shop pages) now forward to the matching new pages.
+
 ## 1.2
 
 - Tuned the layout for iPhone and Android screens: slimmer top bar, larger tap areas, no text under 12px, full-width buttons, and photo crops that keep faces in view.
