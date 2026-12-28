@@ -112,6 +112,7 @@ a{color:inherit}
 .strip .ph{height:clamp(300px,42vw,600px)}
 .strip .ph + .ph{border-left:1px solid var(--line)}
 @media(max-width:700px){.strip{grid-template-columns:1fr 1fr}.strip .ph{height:240px}.strip .ph:first-child{grid-column:1/-1;height:300px}.strip .ph:nth-child(2){border-left:0}.strip .ph:first-child + .ph{border-top:1px solid var(--line)}.strip .ph:last-child{border-top:1px solid var(--line)}}
+@media(max-width:700px){.strip--two-mobile .ph:first-child{display:none}.strip--two-mobile .ph:first-child + .ph,.strip--two-mobile .ph:last-child{border-top:0}}
 
 /* contents */
 .contents{list-style:none;margin:32px 0 0;padding:0;border-top:1px solid var(--line)}
@@ -390,6 +391,9 @@ body.one-class .chapter{border-top:0}
 .faq details div{padding:0 0 20px;max-width:40em}
 .faq details p{margin:0 0 10px}
 .faq a{text-underline-offset:3px}
+.questions .faq{border-top-color:#777}
+.questions .faq details{border-bottom-color:#777}
+.questions :focus-visible{outline-color:#fff}
 .policies{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px clamp(20px,3vw,40px);margin-top:28px}
 .policies div{border-top:1px solid var(--line);padding-top:18px}
 .policies h3{font:300 22px/1.15 var(--serif);text-transform:uppercase;letter-spacing:.05em;margin:0 0 10px}
@@ -454,3 +458,65 @@ body.one-class .chapter{border-top:0}
 /* real photos in place: hide placeholder label */
 .ph:has(img)::after{display:none}
 .ph:has(img) img{filter:none}
+
+/* ---------- phones (iPhone and Android, about 320-600px wide) ----------
+   Last in the file so these win. Larger screens are not affected. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.jumprow .wrap{scrollbar-width:none}
+.jumprow .wrap::-webkit-scrollbar{display:none}
+/* the open menu scrolls when it is taller than the screen (phones held sideways) */
+.mobile-menu{max-height:calc(100vh - 77px);max-height:calc(100dvh - 77px);overflow-y:auto;overscroll-behavior:contain}
+
+@media(max-width:600px),(max-height:500px) and (max-width:960px){
+  /* comfortable tap areas (44px+) without moving the text */
+  .textlink,.t-cta,.ch-next a,.fu-info a{position:relative}
+  .textlink::after,.ch-next a::after{content:"";position:absolute;inset:-14px 0}
+  .fu-info a::after{content:"";position:absolute;inset:-9px 0}
+  .ed-links{gap:30px}
+  .footer p:has(a){margin:0}
+  .footer p a{display:inline-block;padding:10px 0;min-width:44px}
+  /* smallest text is 12px */
+  .fu-info dt,.before dt,.creds dt,.ch-meta,.cls-meta,.ch-next a,.best-tag,.jumprow a small,.sub .label,.sub .textlink{font-size:12px;letter-spacing:.1em}
+  .ch-meta{gap:16px}
+  .ch-meta span{min-width:auto}
+  .ch-meta span + span{text-align:right}
+}
+
+@media(max-width:600px){
+  :root{--pad:20px}
+  /* slimmer sticky bar */
+  .nav .wrap{min-height:64px;gap:12px}
+  .mark,.mark img{width:48px;height:48px}
+  .nav .right .btn{min-height:44px;padding:0 18px}
+  .menu-btn{margin-right:-11px}
+  .mobile-menu{max-height:calc(100vh - 65px);max-height:calc(100dvh - 65px)}
+  .mobile-menu .btn{width:100%}
+  .jumprow{top:64px}
+  .jumprow a{padding:12px 0;min-height:48px;justify-content:center}
+  .jumprow a span,.jumprow a small{display:none}
+  .chapter{scroll-margin-top:114px}
+  /* photos leave room for the title on the first screen */
+  .top-photo{height:58vh;height:58svh;min-height:320px}
+  .page-photo{height:42vh;height:42svh;min-height:260px}
+  .page-head{padding-top:36px}
+  .ch-photo{min-height:320px}
+  .closing{min-height:440px}
+  /* keep faces in frame when wide photos are cropped to a phone */
+  .top-photo img[src*="pricing-hero"]{object-position:12% center!important}
+  .page-photo img[src*="pricing-img-0531"]{object-position:72% top!important}
+  .coach .ph,.origin .ph{aspect-ratio:4/5}
+  /* spacing */
+  .prices,.tiers{gap:40px}
+  .rv-link{gap:32px}
+  .more a{white-space:nowrap}
+  .cls-foot{padding-left:var(--pad);padding-right:var(--pad)}
+  /* main buttons span the column */
+  .price .btn,.tier .btn,.fu-text .btn,.ch-text .btn,.cls-foot .btn,.closing .btn,.start .panel > .btn,.callout .btn{width:100%;align-self:stretch}
+}
+
+@media(max-height:500px) and (max-width:960px){
+  /* phones held sideways: only the main bar stays on screen */
+  .jumprow{position:static}
+  .chapter{scroll-margin-top:77px}
+  .top-photo,.page-photo{height:70vh;height:70svh;min-height:240px}
+}

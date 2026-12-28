@@ -54,14 +54,13 @@
 
 <main>
 
-  <div class="ph page-photo top" data-slot="classes-hero-color.jpg"><img src="assets/photos/web/classes-hero-color-1200.webp" srcset="assets/photos/web/classes-hero-color-480.webp 480w, assets/photos/web/classes-hero-color-800.webp 800w, assets/photos/web/classes-hero-color-1200.webp 1200w, assets/photos/web/classes-hero-color-1600.webp 1600w, assets/photos/web/classes-hero-color-2000.webp 2000w" sizes="(max-width:600px) 200vw, (max-width:900px) 125vw, 100vw" alt="Clients working on the reformers with their feet in the straps" fetchpriority="high" style="object-position:center top"></div>
+  <div class="ph page-photo top" data-slot="classes-hero-color.jpg"><img src="assets/photos/web/classes-hero-color-1200.webp" srcset="assets/photos/web/classes-hero-color-480.webp 480w, assets/photos/web/classes-hero-color-800.webp 800w, assets/photos/web/classes-hero-color-1200.webp 1200w, assets/photos/web/classes-hero-color-1600.webp 1600w, assets/photos/web/classes-hero-color-2000.webp 2000w" sizes="(max-width:600px) 65vh, (max-width:900px) 125vw, 100vw" alt="Clients working on the reformers with their feet in the straps" fetchpriority="high" style="object-position:center top"></div>
 
   <!-- PAGE HEADER -->
   <section class="wrap page-head">
     <p class="label">No. 02 &nbsp;&mdash;&nbsp; The Classes</p>
     <h1 class="ed-title">The<br>Classes</h1>
     <p class="ed-stand">Five classes. One program.</p>
-    <p class="muted" style="max-width:36em;margin:0">Every class works your whole body, capped at seven reformers. They differ in pace, intensity and equipment.</p>
   </section>
 
   <!-- JUMP ROW -->
@@ -155,13 +154,12 @@
       <div>
         <h4>Contact</h4>
         <p><a href="mailto:info@alignpilates.fit">info@alignpilates.fit</a></p>
-        <p>Text or call (919) 421-1982</p>
+        <p><a href="tel:+19194211982">Text or call (919) 421-1982</a></p>
       </div>
       <div>
         <h4>Follow</h4>
         <p><a href="https://www.instagram.com/align_pilates_nc/" target="_blank" rel="noopener">Instagram</a></p>
         <p><a href="https://studio.altitude.yoga" target="_blank" rel="noopener">Altitude Yoga, our sister studio</a></p>
-        <p><a href="https://www.shop.altitude.yoga" target="_blank" rel="noopener">Shop</a></p>
       </div>
     </div>
     <div class="base">
@@ -181,6 +179,8 @@
       if(!chs.some(c=>c.id===id))id=chs[0].id;
       chs.forEach(c=>c.hidden=c.id!==id);
       document.querySelectorAll(".jumprow [data-tab]").forEach(t=>t.setAttribute("aria-current",t.dataset.tab===id?"true":"false"));
+      const row=document.querySelector(".jumprow .wrap"),on=row.querySelector("[aria-current=true]");
+      row.scrollTo({left:on.offsetLeft-row.offsetLeft-(row.clientWidth-on.offsetWidth)/2}); /* phones: keep the picked class in view */
       if(scroll)document.querySelector(".jumprow").scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
     };
     tabs.forEach(t=>t.addEventListener("click",e=>{e.preventDefault();history.replaceState(null,"","#"+t.dataset.tab);show(t.dataset.tab,t.closest(".ch-next"))}));

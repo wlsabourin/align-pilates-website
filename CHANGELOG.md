@@ -2,6 +2,11 @@
 
 Add a new entry at the top for each change you publish, and bump the number. The top `## x.y` heading is the version shown in every page footer.
 
+## 1.2
+
+- Tuned the layout for iPhone and Android screens: slimmer top bar, larger tap areas, no text under 12px, full-width buttons, and photo crops that keep faces in view.
+- The menu now scrolls on phones held sideways, and the footer phone number can be tapped to call.
+
 ## 1.1
 
 - Refined the page background and editorial heading spacing; replaced the homepage text wordmark with the graphic logo.
