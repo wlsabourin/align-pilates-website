@@ -2,6 +2,10 @@
 
 Add a new entry at the top for each change you publish, and bump the number. The top `## x.y` heading is the version shown in every page footer.
 
+## 1.4
+
+- About page: corrected Erica's certification to "NASM Stretch and Flexibility Coach".
+
 ## 1.3
 
 - Old addresses from the Wix site (About, Classes, Pricing plans, and shop pages) now forward to the matching new pages.

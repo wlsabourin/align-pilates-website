@@ -289,9 +289,9 @@ A working preview exists (about.html). Match it.
 5. **Your coaches** — **dark band**. Two coaches only (no other bios carry over):
 
 **ERICA** · *Founder & Lead Instructor · Creator of the Align Method*
-Erica is the owner and lead instructor, bringing hands-on expertise to every session. She's a Balanced Body comprehensively certified Pilates instructor, an NASM Corrective Exercise Specialist, and an NASM Stretching and Flexibility Coach.
+Erica is the owner and lead instructor, bringing hands-on expertise to every session. She's a Balanced Body comprehensively certified Pilates instructor, an NASM Corrective Exercise Specialist, and an NASM Stretch and Flexibility Coach.
 Her client list spans from Division I athletes to professional football and basketball players, alongside everyday clients working to move better through daily life. That range shapes how she teaches, reading each body in the room and adjusting on the spot, whether the goal is peak performance or building strength, flexibility, and mobility.
-Credentials list — *Certifications:* Balanced Body Comprehensive Pilates Instructor · NASM Corrective Exercise Specialist · NASM Stretching and Flexibility Coach. *Continuing education:* Advanced Training in Movement and Chronic Low Back Pain, Polestar Pilates (2024).
+Credentials list — *Certifications:* Balanced Body Comprehensive Pilates Instructor · NASM Corrective Exercise Specialist · NASM Stretch and Flexibility Coach. *Continuing education:* Advanced Training in Movement and Chronic Low Back Pain, Polestar Pilates (2024).
 
 **WESLEY** · *Instructor · Marketing & Creative Director*
 Wesley is a Balanced Body-educated Pilates instructor known for creating a welcoming, supportive environment where clients feel at ease from their very first class. She teaches from a strong Pilates foundation enhanced with an artist's eye, with creative sequences, curated playlists, and an atmosphere that makes every session feel as good as it works.
