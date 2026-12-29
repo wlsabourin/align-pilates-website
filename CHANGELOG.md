@@ -2,6 +2,11 @@
 
 Add a new entry at the top for each change you publish, and bump the number. The top `## x.y` heading is the version shown in every page footer.
 
+## 1.5
+
+- Silver and Gold membership buttons now open Altitude's own Mindbody page. The old link sent computers to Mindbody's general homepage.
+- Added click tracking for Google Analytics (`assets/analytics.js`): booking, packs, memberships, calls, emails, and directions. It stays off until the measurement ID is filled in.
+
 ## 1.4
 
 - About page: corrected Erica's certification to "NASM Stretch and Flexibility Coach".
