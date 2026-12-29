@@ -1,6 +1,6 @@
 // Google Analytics 4. Paste this studio's measurement ID ("G-…") between the quotes to turn
 // tracking on. While it is empty, nothing loads and nothing is sent.
-const GA_ID = '';
+const GA_ID = 'G-0ZC08BXQ2H';
 
 // Only the published site is counted, never a local preview.
 const LIVE_HOST = 'www.alignpilates.fit';

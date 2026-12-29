@@ -2,6 +2,10 @@
 
 Add a new entry at the top for each change you publish, and bump the number. The top `## x.y` heading is the version shown in every page footer.
 
+## 1.6
+
+- Google Analytics is now recording visits and booking, pack, membership, call, email, and directions clicks.
+
 ## 1.5
 
 - Silver and Gold membership buttons now open that membership's own purchase page. The old link sent computers to Mindbody's general homepage.
