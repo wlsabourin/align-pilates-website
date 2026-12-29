@@ -2,6 +2,10 @@
 
 Add a new entry at the top for each change you publish, and bump the number. The top `## x.y` heading is the version shown in every page footer.
 
+## 1.7
+
+- Added the Google Search Console verification file (`redirects/google16bef6b5318fad4b.html`). Keep it, or Google stops showing search data.
+
 ## 1.6
 
 - Google Analytics is now recording visits and booking, pack, membership, call, email, and directions clicks.
